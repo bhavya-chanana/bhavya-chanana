@@ -1,16 +1,16 @@
 <!-- LANDSAT:START -->
 <p align="center">
-<img src="assets/landsat/b-holla-bend.webp" width="120" alt="B: Holla Bend, Arkansas, United States" title="B · Holla Bend, Arkansas, United States">
-<img src="assets/landsat/h-kyrgyzstan.webp" width="120" alt="H: Southwestern Kyrgyzstan" title="H · Southwestern Kyrgyzstan">
-<img src="assets/landsat/a-yukon-delta.webp" width="120" alt="A: Yukon Delta, Alaska, United States" title="A · Yukon Delta, Alaska, United States">
-<img src="assets/landsat/v-new-south-wales.webp" width="120" alt="V: New South Wales, Australia" title="V · New South Wales, Australia">
-<img src="assets/landsat/y-tasman-glacier.webp" width="120" alt="Y: Tasman Glacier, New Zealand" title="Y · Tasman Glacier, New Zealand">
-<img src="assets/landsat/a-amazon-shortwave.webp" width="120" alt="A: Amazon River, Peru" title="A · Amazon River, Peru (false colour, shortwave infrared)">
+<img src="assets/landsat/b-humaita.webp" width="120" alt="B: Madeira River, Brazil" title="B · Madeira River, Brazil">
+<img src="assets/landsat/h-khorinsky.webp" width="120" alt="H: Khorinsky District, Russia" title="H · Khorinsky District, Russia">
+<img src="assets/landsat/a-guakhmaz.webp" width="120" alt="A: Lake Guakhmaz, Azerbaijan" title="A · Lake Guakhmaz, Azerbaijan">
+<img src="assets/landsat/v-mapleton.webp" width="120" alt="V: Mapleton, Maine, United States" title="V · Mapleton, Maine, United States">
+<img src="assets/landsat/y-biobio.webp" width="120" alt="Y: Bíobío River, Chile" title="Y · Bíobío River, Chile">
+<img src="assets/landsat/a-hickman-infrared.webp" width="120" alt="A: Hickman, Kentucky, United States" title="A · Hickman, Kentucky, United States (false colour, near infrared)">
 </p>
 
-<p align="center"><sub>29 December 2026 · day 5 of 3,888 · a new set at midnight IST</sub></p>
+<p align="center"><sub>30 December 2026 · day 6 of 3,888 · a new set at midnight IST</sub></p>
 
-<p align="center"><sub><b>B</b> Holla Bend, Arkansas, United States · <b>H</b> Southwestern Kyrgyzstan · <b>A</b> Yukon Delta, Alaska, United States · <b>V</b> New South Wales, Australia · <b>Y</b> Tasman Glacier, New Zealand · <b>A</b> Amazon River, Peru (false colour, shortwave infrared)</sub></p>
+<p align="center"><sub><b>B</b> Madeira River, Brazil · <b>H</b> Khorinsky District, Russia · <b>A</b> Lake Guakhmaz, Azerbaijan · <b>V</b> Mapleton, Maine, United States · <b>Y</b> Bíobío River, Chile · <b>A</b> Hickman, Kentucky, United States (false colour, near infrared)</sub></p>
 <!-- LANDSAT:END -->
 
 <p align="center"><sub>My name, spelled by rivers, lakes and ice as Landsat saw them. A different set every day, with no repeat until August 2037.</sub></p>
