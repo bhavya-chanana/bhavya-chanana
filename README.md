@@ -1,16 +1,16 @@
 <!-- LANDSAT:START -->
 <p align="center">
-<img src="assets/landsat/b-humaita.webp" width="120" alt="B: Madeira River, Brazil" title="B · Madeira River, Brazil">
+<img src="assets/landsat/b-holla-bend.webp" width="120" alt="B: Holla Bend, Arkansas, United States" title="B · Holla Bend, Arkansas, United States">
 <img src="assets/landsat/h-brunswick.webp" width="120" alt="H: Brunswick, Maryland, United States" title="H · Brunswick, Maryland, United States">
-<img src="assets/landsat/a-amazon-shortwave.webp" width="120" alt="A: Amazon River, Peru" title="A · Amazon River, Peru (false colour, shortwave infrared)">
-<img src="assets/landsat/v-mapleton.webp" width="120" alt="V: Mapleton, Maine, United States" title="V · Mapleton, Maine, United States">
-<img src="assets/landsat/y-tasman-glacier.webp" width="120" alt="Y: Tasman Glacier, New Zealand" title="Y · Tasman Glacier, New Zealand">
-<img src="assets/landsat/a-hickman.webp" width="120" alt="A: Hickman, Kentucky, United States" title="A · Hickman, Kentucky, United States">
+<img src="assets/landsat/a-hickman-infrared.webp" width="120" alt="A: Hickman, Kentucky, United States" title="A · Hickman, Kentucky, United States (false colour, near infrared)">
+<img src="assets/landsat/v-cellina-meduna.webp" width="120" alt="V: Cellina and Meduna Rivers, Italy" title="V · Cellina and Meduna Rivers, Italy">
+<img src="assets/landsat/y-virrila.webp" width="120" alt="Y: Estuario de Virrila, Peru" title="Y · Estuario de Virrila, Peru">
+<img src="assets/landsat/a-amazon-infrared.webp" width="120" alt="A: Amazon River, Peru" title="A · Amazon River, Peru (false colour, near infrared)">
 </p>
 
-<p align="center"><sub>1 January 2027 · day 8 of 3,888 · a new set at midnight IST</sub></p>
+<p align="center"><sub>2 January 2027 · day 9 of 3,888 · a new set at midnight IST</sub></p>
 
-<p align="center"><sub><b>B</b> Madeira River, Brazil · <b>H</b> Brunswick, Maryland, United States · <b>A</b> Amazon River, Peru (false colour, shortwave infrared) · <b>V</b> Mapleton, Maine, United States · <b>Y</b> Tasman Glacier, New Zealand · <b>A</b> Hickman, Kentucky, United States</sub></p>
+<p align="center"><sub><b>B</b> Holla Bend, Arkansas, United States · <b>H</b> Brunswick, Maryland, United States · <b>A</b> Hickman, Kentucky, United States (false colour, near infrared) · <b>V</b> Cellina and Meduna Rivers, Italy · <b>Y</b> Estuario de Virrila, Peru · <b>A</b> Amazon River, Peru (false colour, near infrared)</sub></p>
 <!-- LANDSAT:END -->
 
 <p align="center"><sub>My name, spelled by rivers, lakes and ice as Landsat saw them. A different set every day, with no repeat until August 2037.</sub></p>
